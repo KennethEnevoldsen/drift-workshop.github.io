@@ -1,0 +1,21 @@
+# Site settings
+title: DRIFT Workshop
+description: ""
+url: "https://drift-workshop.github.io"
+baseurl: ""
+
+# Theme (pulled from GitHub at build time, no need to copy its files)
+remote_theme: lgalke/swiss
+# Choose from: black (default), blue, gray, magenta, orange, red, white, yellow
+theme_color: orange
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-remote-theme
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
