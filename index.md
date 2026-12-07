@@ -1,5 +1,6 @@
 ---
 layout: page
+title: Language Models in Nonstationary Environments
 ---
 
 The first DRIFT workshop on Language Models in Nonstationary Environments will be held at the 26th NoDaLiDa Conference in Copenhagen. The workshop will take place in the morning session on Friday, May 28, 2027.
