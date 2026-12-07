@@ -2,7 +2,11 @@
 layout: page
 ---
 
-# Language Models in Non-stationary Environments
+# Language Models in Nonstationary Environments
+
+The first DRIFT workshop on Language Models in Nonstationary Environments will be held at the 26th NoDaLiDa Conference in Copenhagen. The workshop will take place in the morning session on Friday, May 28, 2027.
+
+## Workshop description
 
 Language models are no longer static artifacts. After release they are fine-tuned, merged, extended with memory and redeployed, while the language, knowledge and norms they are meant to reflect keep changing: new words enter use, meanings shift, facts expire, and what counts as acceptable behaviour is renegotiated. Yet our main tools for understanding and governing language models assume stability. Benchmarks are fixed snapshots that saturate and leak into training data. Alignment is treated as a target reached once and then preserved. Interpretability usually studies a single checkpoint rather than a model’s development.
 This workshop starts from the premise that the model, the way we measure it, and the values we align it to are all moving targets, and that they need to be studied together. We invite work on three connected fronts:
@@ -26,12 +30,11 @@ Topics of interest include, but are not limited to:
 
 By bringing together researchers in continual learning, evaluation, alignment and language change, we aim to develop shared methods for language models that are continuously updated and need to accommodate challenging, non-stationary environments.
 
-## Submit a paper to the workshop
+## Call for papers {.id="cfp"}
 
 *information coming soon*
 
-
-## Organiser(s)
+## Organisers
 
 * Lukas Galke Poech, Associate Professor, University of Southern Denmark
 * Kenneth Enevoldsen, Assistant Professor, Aarhus University
@@ -51,12 +54,12 @@ Hofmann, V., Heineman, D., Magnusson, I., Lo, K., Dodge, J., Sap, M., … & Smit
 
 Kapoor, S., Kirgis, P., Schwartz, A., Rabanser, S., Allaire, J. J., Bommasani, R., … & Narayanan, A. (2026). Open-world evaluations for measuring frontier AI capabilities. arXiv preprint arXiv:2605.20520.
 
-Minder, J., Dumas, C., Slocum, S., Casademunt, H., Holmes, C., West, R., & Nanda, N. (2026, April). Narrow finetuning leaves clearly readable traces in activation differences. In International Conference on Learning Representations (Vol. 2026, pp. 35340-35406).
+Minder, J., Dumas, C., Slocum, S., Casademunt, H., Holmes, C., West, R., & Nanda, N. (2026). Narrow finetuning leaves clearly readable traces in activation differences. ICLR.
 
 Stengel-Eskin, E., Sander, N., Bonetti, C., Boguraev, S., Bowler, J., Sirin, H., & Kirby, S. (2026). GlossoGen: Emergent Language in Complex Multi-Agent LLM Interactions. arXiv preprint arXiv:2609.01491.
 
-Tonini, F., Torrielli, F., Lautrup, A. D., Schneider-Kamp, P., Çelikok, M. M., & Poech, L. G. (2026). The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment. AI Transparency Conference 2026, published in AI Transparency Journal.
+Tonini, F., Torrielli, F., Lautrup, A. D., Schneider-Kamp, P., Çelikok, M. M., & Poech, L. G. (2026). The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment. AI Transparency Conference.
 
 Yang, Y., Zhou, J., Ding, X., Huai, T., Liu, S., Chen, Q., … & He, L. (2025). Recent advances of foundation language models-based continual learning: A survey. ACM Computing Surveys, 57(5), 1-38.
 
-Enevoldsen, K., Jensen, K. N., Kostkan, J., Szabó, B., Kardos, M., Vad, K., … & Nielbo, K. (2026). Dynaword: From One-shot to Continuously Developed Datasets. Proceedings of the Language Resources and Evaluation Conference (LREC 2026)
+Enevoldsen, K., Jensen, K. N., Kostkan, J., Szabó, B., Kardos, M., Vad, K., … & Nielbo, K. (2026). Dynaword: From One-shot to Continuously Developed Datasets. LREC 2026.
