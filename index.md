@@ -30,11 +30,11 @@ Topics of interest include, but are not limited to:
 
 By bringing together researchers in continual learning, evaluation, alignment and language change, we aim to develop shared methods for language models that are continuously updated and need to accommodate challenging, non-stationary environments.
 
-## Invited speakers{#speakers}
+## Invited speakers {#speakers}
 
 *to be announced*
 
-## Call for papers{#cfp}
+## Call for papers {#cfp}
 
 *to be announced*
 
