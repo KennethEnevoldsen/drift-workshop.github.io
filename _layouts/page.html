@@ -1,0 +1,49 @@
+---
+layout: default
+---
+<style>
+  .page-hero { display: flex; align-items: flex-start; gap: 2rem; flex-wrap: wrap; }
+  .page-hero-logo { width: 220px; max-width: 45%; height: auto; flex: 0 0 auto; margin-top: 18px; }
+  .page-hero-text { flex: 1 1 320px; min-width: 0; }
+  .page-hero .page-title { margin-top: 0; }
+  .page-subtitle { font-size: 40px; line-height: 1.15; font-weight: normal; margin-top: 0.4em; }
+  .page-overview { clear: both; }
+  .page-overview ul { list-style: none; margin: 1.25em 0 0; padding: 0; font-size: 18px; }
+  .page-overview li { display: inline; white-space: nowrap; }
+  .page-overview li:not(:last-child) { margin-right: 1.5em; }
+  .page-overview a { text-decoration: none; }
+  .page-overview a:hover { text-decoration: underline; }
+  @media (max-width: 40em) {
+    .page-hero { gap: 1rem; }
+    .page-hero-logo { width: 160px; max-width: 60%; margin-top: 0; }
+    .page-hero .page-title { font-size: 56px; }
+    .page-subtitle { font-size: 24px; }
+  }
+</style>
+<article class="container mx-auto px-2 mt2 mb4">
+  <header class="page-hero py-4 mt-3">
+    {% if page.logo %}
+    <img class="page-hero-logo" src="{{ page.logo | prepend: site.baseurl }}" alt="{{ page.title }} logo">
+  {% endif %}
+    <div class="page-hero-text">
+      <h1 class="h0 page-title">{{ page.title }}</h1>
+      {% if page.subtitle %}
+      <p class="page-subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+    </div>
+  </header>
+  <div class="col-4 sm-width-full border-top-thin">
+  </div>
+  {% if page.overview %}
+  <nav class="page-overview" aria-label="Page overview">
+    <ul>
+      {% for item in page.overview %}
+      <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
+  <div class="prose mb-4 py-4">
+    {{ content }}
+  </div>
+</article>

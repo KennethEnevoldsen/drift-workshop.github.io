@@ -1,11 +1,22 @@
 ---
 layout: page
-title: Language Models in Nonstationary Environments
+title: DRIFT
+subtitle: Language Models in Nonstationary Environments
+logo: /assets/images/drift-logo.svg
+overview:
+  - title: About
+    url: "#workshop-description"
+  - title: Call for papers
+    url: "#cfp"
+  - title: Invited speakers
+    url: "#speakers"
+  - title: Organisers
+    url: "#organisers"
 ---
 
-The first DRIFT workshop on Language Models in Nonstationary Environments will be held at the 26th NoDaLiDa Conference in Copenhagen. The workshop will take place in the morning session on Friday, May 28, 2027.
+The first DRIFT workshop on Language Models in Nonstationary Environments will be held at the [26th NoDaLiDa Conference](https://eventsignup.ku.dk/nodalida-27) in Copenhagen. The workshop will take place in the morning session on Friday, May 28, 2027.
 
-## Workshop description
+## Workshop description {#workshop-description}
 
 Language models are no longer static artifacts. After release they are fine-tuned, merged, extended with memory and redeployed, while the language, knowledge and norms they are meant to reflect keep changing: new words enter use, meanings shift, facts expire, and what counts as acceptable behaviour is renegotiated. Yet our main tools for understanding and governing language models assume stability. Benchmarks are fixed snapshots that saturate and leak into training data. Alignment is treated as a target reached once and then preserved. Interpretability usually studies a single checkpoint rather than a model’s development.
 This workshop starts from the premise that the model, the way we measure it, and the values we align it to are all moving targets, and that they need to be studied together. We invite work on three connected fronts:
@@ -45,7 +56,7 @@ By bringing together researchers in continual learning, evaluation, alignment an
 
 *More invited speakers t.b.a.*
 
-## Organisers
+## Organisers {#organisers}
 
 * Lukas Galke Poech, Associate Professor, University of Southern Denmark
 * Kenneth Enevoldsen, Assistant Professor, Aarhus University
