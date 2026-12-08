@@ -35,7 +35,15 @@ By bringing together researchers in continual learning, evaluation, alignment an
 
 ## Invited speakers {#speakers}
 
-*to be announced*
+<div style="text-align: center; max-width: 220px;">
+  <a href="https://anne-lauscher.de/">
+    <img src="{{ site.baseurl }}/assets/images/annelauscher.jpg" alt="Anne Lauscher" style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover; object-position: center 20%;">
+  </a>
+  <p style="margin: 0.5em 0 0;"><strong><a href="https://anne-lauscher.de/">Anne Lauscher</a></strong></p>
+  <p style="margin: 0;">Full Professor, University of Hamburg</p>
+</div>
+
+*More invited speakers t.b.a.*
 
 ## Organisers
 
