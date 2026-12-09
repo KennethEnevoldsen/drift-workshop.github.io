@@ -7,7 +7,7 @@ baseurl: ""
 # Theme (pulled from GitHub at build time, no need to copy its files)
 remote_theme: lgalke/swiss
 # Choose from: black (default), blue, gray, magenta, orange, red, white, yellow
-theme_color: orange
+theme_color: red # accent colours overridden in assets/style.scss to match the logo
 
 # Build settings
 markdown: kramdown

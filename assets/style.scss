@@ -1,0 +1,38 @@
+---
+# Overrides the Swiss theme's stylesheet so accents match the logo reds
+---
+@charset "utf-8";
+
+$logo-red-dark: #6B0F1A;
+$logo-red: #B3172E;
+
+$color-background: $logo-red;
+$color-text-accent: $logo-red;
+$color-primary-link: $logo-red;
+$color-code: $logo-red-dark;
+$color-border: $logo-red;
+
+@import "theme-red.scss";
+
+/* Share buttons in the footer */
+.share { display: flex; align-items: center; gap: 10px; }
+.share-label { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: $logo-red-dark; margin-right: 4px; }
+.share-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 1.5px solid $logo-red; color: $logo-red;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+.share-btn svg { width: 17px; height: 17px; fill: currentColor; }
+.share-btn:hover, .share-btn:focus-visible { background-color: $logo-red; color: #fff; text-decoration: none; transform: translateY(-1px); }
+.share-btn:focus-visible { outline: 2px solid $logo-red-dark; outline-offset: 2px; }
+
+/* Funders row in the footer */
+.funders { display: flex; align-items: center; gap: 16px; }
+
+/* Footer layout: contact + share on the left, funders on the right */
+.footer-row { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.footer-left { display: flex; flex-direction: column; gap: 12px; }
+.footer-contact { margin: 0; }
+.funders-label { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: $logo-red-dark; }
+.funder-logo { height: 64px; width: auto; display: block; }
